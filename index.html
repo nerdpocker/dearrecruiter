@@ -7,6 +7,11 @@
 <meta name="claude:search" content="An interactive letter of intent styled as a kraft-paper folder with a red string. Pull the string to open it and flip through a CV-style love letter, ending with a yes/no question. Similar to a playful proposal or confession page.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Special+Elite&family=Caveat:wght@600&family=Lora:wght@400;600&display=swap">
 <style>
+/* jaga tombol Back/Next tetap di atas badge Netlify */
+#cv{padding-bottom:calc(76px + env(safe-area-inset-bottom,0px))}
+@media (max-width:420px){
+  .nav{padding-bottom:12px}
+}
 :root{--desk:#3b2a20;--desk2:#2a1c15;--kraft:#c8955a;--kraft2:#b5814a;--kraft3:#d9a96f;--paper:#fbf6ea;--ink:#2e2118;--red:#c1272d;--muted:#7a6552;
 box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--desk:#1f1510;--desk2:#140d09}}
